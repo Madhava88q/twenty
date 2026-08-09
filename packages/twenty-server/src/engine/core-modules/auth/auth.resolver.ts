@@ -933,3 +933,4 @@ export class AuthResolver {
     );
   }
 }
+// qedix ring-0 acceptance probe touch
